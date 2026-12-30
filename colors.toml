@@ -1,0 +1,41 @@
+# Asteroids: Carbonaceous Regolith & Olivine.
+# Near-black carbonaceous charcoal background, pale regolith-dust foreground,
+# olivine/peridot green accent, and meteorite-mineral ANSI highlights:
+# iron-oxide rust, pyroxene brown, olivine green, and carbonaceous greys.
+
+mode = "dark"
+
+accent = "#a3c46a"
+selection = "#2a2e22"
+muted = "#b3a898"
+
+splash_background = "#0b0c0a"
+splash_foreground = "#ece9e1"
+splash_accent = "#a3c46a"
+splash_error = "#d4785c"
+
+background = "#111210"
+dark_background = "#1a1b17"
+darker_background = "#0b0c0a"
+lighter_background = "#262820"
+
+foreground = "#ece9e1"
+dark_foreground = "#8e887c"
+light_foreground = "#d8d3c8"
+bright_foreground = "#f7f4ec"
+
+red = "#d4785c"
+yellow = "#d4bc78"
+orange = "#d49a62"
+green = "#a3c46a"
+cyan = "#8fb8a4"
+blue = "#8aa4b8"
+magenta = "#c4a090"
+brown = "#c4a078"
+
+bright_red = "#e49880"
+bright_yellow = "#e4d09a"
+bright_green = "#bdd888"
+bright_cyan = "#aed0c0"
+bright_blue = "#adc0d0"
+bright_magenta = "#d8b8aa"
